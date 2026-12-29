@@ -1,0 +1,50 @@
+{
+  "name": "@uglo/cli",
+  "version": "0.3.1",
+  "description": "Uglo Agent — one MCP gateway for global cloud storage, for AI assistants (Claude, Cursor, etc.)",
+  "type": "module",
+  "bin": {
+    "uglo": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "!dist/**/*.map"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test test/catalog.test.mjs test/remote.test.mjs test/s3.test.mjs test/env.test.mjs test/adapter.test.mjs test/api-client.test.mjs test/security.test.mjs test/credentials.test.mjs test/policy.test.mjs test/protocol.test.mjs test/instances.test.mjs test/webdav.test.mjs test/routing.test.mjs test/relay.test.mjs test/lease.test.mjs",
+    "prepublishOnly": "npm run build",
+    "dev": "tsc --watch",
+    "start": "node ./dist/index.js",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.8.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/abcamus/uglo-client"
+  },
+  "homepage": "https://uglohub.com",
+  "bugs": {
+    "url": "https://github.com/abcamus/uglo-client/issues"
+  },
+  "keywords": [
+    "mcp",
+    "uglo",
+    "cloud-storage",
+    "gateway",
+    "s3",
+    "webdav"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "mcpName": "io.github.abcamus/uglo"
+}

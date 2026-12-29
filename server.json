@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.abcamus/uglo",
+  "description": "One MCP server for all your cloud drives: cross-drive search, read and copy.",
+  "version": "0.3.1",
+  "repository": {
+    "url": "https://github.com/abcamus/uglo-client",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@uglo/cli",
+      "version": "0.3.1",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.uglohub.com/mcp"
+    }
+  ]
+}
