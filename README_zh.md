@@ -148,6 +148,7 @@ npm test
 - [控制台](https://uglohub.com/dashboard)
 - [npm 包](https://www.npmjs.com/package/@uglo/cli)
 - [问题反馈](https://github.com/abcamus/uglo-client/issues)
+- [OpenAPI 规范](openapi.json)
 - [更新日志](CHANGELOG.md)
 
 ## 参与贡献

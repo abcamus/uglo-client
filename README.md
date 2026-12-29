@@ -147,6 +147,7 @@ npm test
 - [Dashboard](https://uglohub.com/dashboard)
 - [npm package](https://www.npmjs.com/package/@uglo/cli)
 - [Issues](https://github.com/abcamus/uglo-client/issues)
+- [OpenAPI spec](openapi.json)
 - [Changelog](CHANGELOG.md)
 
 ## Contributing
